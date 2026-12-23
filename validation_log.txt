@@ -1,0 +1,5 @@
+
+Total rows read: 9193
+Rows with errors (removed): 0
+Non-PHP rows (removed): 0
+PHP rows kept: 9193
